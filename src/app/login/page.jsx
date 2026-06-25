@@ -27,7 +27,7 @@ export default function LoginPage() {
         return
       }
 
-      document.cookie = `admin_token=${data.token}; path=/; max-age=${7 * 24 * 60 * 60}`
+      document.cookie = `admin_token=${data.token}`
       localStorage.setItem('admin_user', JSON.stringify(data.user))
       router.push('/dashboard')
     } catch {
